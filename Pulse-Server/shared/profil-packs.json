@@ -1,0 +1,5 @@
+[
+ { "id": "schwert", "name": "Pulse Only Sword.zip", "alt": ["Pulse Only Sword (Swight).zip"], "text": "Kurze Schwerter, klare Blöcke, bunte Rüstung", "url": "https://cdn.modrinth.com/data/N35XCwpT/versions/bsYLcmCI/Swight_V3HEMax.zip", "sha1": "93512008446e043168bedd1d1d1f6ee86a3acb42", "size": 8488959 },
+ { "id": "uhc", "name": "Pulse UHC.zip", "alt": [], "text": "Leuchtende Äpfel, umrandete Erze und Spinnweben", "url": "https://cdn.modrinth.com/data/fANnROgF/versions/F25vMfF4/Axe%2B%201.21.11.zip", "sha1": "1d34e51661664cd8cb3189cc8447b01a3260f3c7", "size": 132534 },
+ { "id": "kristall", "name": "Pulse Crystal.zip", "alt": [], "text": "Freie Sicht für Kristalle und Anker", "url": "https://cdn.modrinth.com/data/roQwWt6y/versions/iXqvU6kR/Vanilla%2B%203D%20Crystal%201.21.zip", "sha1": "72b3fe6dd3d9bcab038058040bfe5039c91d57c4", "size": 1893840 }
+]

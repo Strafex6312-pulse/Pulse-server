@@ -1,0 +1,8 @@
+Pulse-Server 1.1.0: Freunde, Chat, Cosmetics, Raenge, Pro und Updates fuer alle mit Pulse.
+
+Port:            8787
+Speicher-Ordner: /daten   (unbedingt als Volume anlegen, sonst ist nach einem Neustart alles weg)
+Pruefen:         https://EURE-ADRESSE/v1/ping   (dort steht hinter "server" die Version)
+
+Diese Dateien muesst ihr nur einmal hochladen. Danach tauscht sich der Server selbst aus,
+wenn ihr im Owner-Launcher unter Admin, Updates eine neue Version verteilt.
