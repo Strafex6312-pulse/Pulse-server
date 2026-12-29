@@ -1,5 +1,0 @@
-[
-  { "title": "Shader", "type": "shader", "hint": "Brauchen Iris, das steckt im FPS-Paket. Im Spiel schaltest du sie mit K ein und aus.", "items": [["makeup-ultra-fast-shaders", "Klarer Himmel", "Sauberer Himmel, weiches Licht und trotzdem genug FPS.", "tal"], ["photon-shader", "Wie im echten Leben", "Echte Wolken, Sonnenstrahlen und Wasser. Braucht eine gute Grafikkarte.", "kirsche"]] },
-  { "title": "Ressourcenpacks", "type": "resourcepack", "hint": "Nach dem Laden im Spiel unter Optionen, Ressourcenpakete einschalten.", "items": [["N35XCwpT", "Swight", "Das PvP-Pack mit kurzen Schwertern und klarem Bild. Only Sword schaltet es von selbst ein.", "pvp"]] },
-  { "title": "Mods", "type": "mod", "hint": "Hier kommen unsere eigenen Mods rein. Es sind noch keine da.", "items": [] }
-]
