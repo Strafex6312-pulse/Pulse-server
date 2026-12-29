@@ -1,0 +1,5 @@
+Pulse-Server: Freunde, Chat, Cosmetics, Raenge und Pro fuer alle mit Pulse.
+
+Port:            8787
+Speicher-Ordner: /daten   (unbedingt als Volume anlegen, sonst ist nach einem Neustart alles weg)
+Pruefen:         https://EURE-ADRESSE/v1/ping

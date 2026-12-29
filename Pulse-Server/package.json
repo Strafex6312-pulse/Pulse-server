@@ -1,0 +1,8 @@
+{
+  "name": "pulse-server",
+  "private": true,
+  "version": "1.0.1",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node server/pulse-server.js" },
+  "dependencies": { "adm-zip": "0.6.1" }
+}
